@@ -1,2 +1,2 @@
 # task-tracker-cli
-Task Tracker CLI using typescript
+Task Tracker CLI to learn typescript
